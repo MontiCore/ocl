@@ -15,15 +15,15 @@ plugins {
 
   id 'de.monticore.generator' version "$mc_version"
   id 'com.gradleup.shadow' version "$shadow_plugin_version"
-  id "io.github.themrmilchmann.ecj" version "0.2.0"
+  id "io.github.themrmilchmann.ecj" version "$ecj_plugin_version"
   id 'jacoco'
-  id 'com.adarshr.test-logger' version "$test_logger_verion"
+  id 'com.adarshr.test-logger' version "$test_logger_version"
   id 'maven-publish'
-  id "com.github.sherter.google-java-format" version "0.9"    // Task "verifyGoogleJavaFormat" and "googleJavaFormat"
+  id "com.github.sherter.google-java-format" version "$google_java_format_plugin_version"    // Task "verifyGoogleJavaFormat" and "googleJavaFormat"
 }
 
 ecj {
-  compilerVersion = "3.43.0"
+  compilerVersion = "$ecj_version"
 }
 
 /* ============================================================ */
@@ -68,13 +68,7 @@ repositories {
   maven {
     credentials.username = mavenUser
     credentials.password = mavenPassword
-    url = sePublicRepo
-  }
-
-  maven {
-    credentials.username = mavenUser
-    credentials.password = mavenPassword
-    url = sePrivateRepo
+    url = repo
   }
 
   mavenCentral()

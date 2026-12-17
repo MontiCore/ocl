@@ -8,13 +8,13 @@ pluginManagement {
     maven {
       credentials.username = mavenUser
       credentials.password = mavenPassword
-      url = sePublicRepo
+      url = repo
     }
     gradlePluginPortal()
   }
 }
 plugins {
-  id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+  id 'org.gradle.toolchains.foojay-resolver-convention' version "$foojay_plugin_version"
 }
 
 rootProject.name = 'ocl'
