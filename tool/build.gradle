@@ -19,7 +19,7 @@ dependencies {
   implementation(project(':'))
   implementation(project(":ocl2smt"))
 
-  implementation "commons-cli:commons-cli:1.4"
+  implementation "commons-cli:commons-cli:$commons_cli_version"
   implementation "de.monticore:monticore-runtime:$mc_version"
   implementation "de.monticore:monticore-grammar:$mc_version"
   implementation "de.monticore.lang:cd4analysis:$mc_version"
