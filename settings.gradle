@@ -8,7 +8,7 @@ pluginManagement {
     maven {
       credentials.username = mavenUser
       credentials.password = mavenPassword
-      url = sePublicRepo
+      url = repo
     }
     gradlePluginPortal()
   }

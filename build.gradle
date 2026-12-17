@@ -68,13 +68,7 @@ repositories {
   maven {
     credentials.username = mavenUser
     credentials.password = mavenPassword
-    url = sePublicRepo
-  }
-
-  maven {
-    credentials.username = mavenUser
-    credentials.password = mavenPassword
-    url = sePrivateRepo
+    url = repo
   }
 
   mavenCentral()

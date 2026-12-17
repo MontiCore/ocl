@@ -10,7 +10,7 @@ repositories {
   }
 
   maven {
-    url = sePublicRepo
+    url = repo
   }
   mavenCentral()
 }
